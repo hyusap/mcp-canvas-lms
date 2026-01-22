@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "canvas-http": {
+      "url": "http://localhost:3000/mcp",
+      "transport": {
+        "type": "streamable-http"
+      },
+      "headers": {
+        "Authorization": "Bearer bcourses.berkeley.edu|1072~ctvexXFHkTkKAwAk8GFTFMYn8YmeuL6cL87L929zNerRDuDvyWZNXKJ4TJ2MYW9r"
+      }
+    }
+  }
+}

@@ -19,8 +19,11 @@
     "build": "tsc",
     "build:watch": "tsc --watch",
     "start": "node build/index.js",
+    "start:http": "node build/http-server.js",
     "dev": "npm run build && npm run start",
+    "dev:http": "npm run build && npm run start:http",
     "dev:watch": "concurrently \"npm run build:watch\" \"nodemon build/index.js\"",
+    "dev:watch:http": "concurrently \"npm run build:watch\" \"nodemon build/http-server.js\"",
     "test": "vitest",
     "test:unit": "vitest --run tests/",
     "test:integration": "vitest --run tests/integration.test.ts",
@@ -73,12 +76,18 @@
     "npm": ">=8.0.0"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.3",
+    "@modelcontextprotocol/sdk": "^1.25.3",
     "axios": "^1.7.2",
-    "dotenv": "^16.4.7"
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
     "@types/node": "^20.11.24",
+    "@types/uuid": "^10.0.0",
     "@typescript-eslint/eslint-plugin": "^7.18.0",
     "@typescript-eslint/parser": "^7.18.0",
     "@vitest/coverage-v8": "^1.6.0",
